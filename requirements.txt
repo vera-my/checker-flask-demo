@@ -1,0 +1,6 @@
+Flask
+pandas
+numpy
+torch
+scikit-learn
+gunicorn
